@@ -1,5 +1,5 @@
 ## Installing Blender
-* [Download the Blender installer](https://download.blender.org/release/Blender4.1/blender-4.1.0-windows-x64.msi)
+* [Download Blender 3.6](https://www.blender.org/download/lts/3-6/) or [Download the Blender installer for 4.1](https://download.blender.org/release/Blender4.1/blender-4.1.0-windows-x64.msi) or [Download Blender 4.2](https://www.blender.org/download/lts/4-2/)
 * Follow the installation steps
 ## Install the Add-on
 * Download the add-on.
@@ -38,3 +38,6 @@ until a crosshair replaces your mouse cursor.
 Asset Pack.\
 ![File Paths > Asset Libraries](https://raw.githubusercontent.com/wiki/CleverChaoFrontiers/Frontiers-Level-Creator-Blender-Addon/Images/wiki-installation_guide/install-img-9.png)
 * To place objects, just drag them into your scene!
+
+
+_Written by LightningWyvern_
