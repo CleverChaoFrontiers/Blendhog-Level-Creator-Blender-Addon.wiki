@@ -1,4 +1,3 @@
-# Frontiers Level Creator Installation Guide
 ## Installing Blender
 * [Download the Blender installer](https://download.blender.org/release/Blender4.1/blender-4.1.0-windows-x64.msi)
 * Follow the installation steps
