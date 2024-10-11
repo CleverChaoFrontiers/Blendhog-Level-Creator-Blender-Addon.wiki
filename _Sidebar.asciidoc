@@ -1,0 +1,16 @@
+.Getting Started
+[%collapsible]
+====
+. link:./Installation-Guide[Installation Guide]
+. link:./Placing-Objects-and-Rails[Placing Objects and Rails]
+====
+.Tutorials
+[%collapsible]
+====
+. link:./Parenting[Parenting]
+. link:./Using-Switches-(general-guide)[Using Switches]
+====
+.Documentation
+[%collapsible]
+====
+====
