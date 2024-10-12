@@ -12,5 +12,35 @@
 ====
 .Documentation
 [%collapsible]
+
 ====
+.Frontiers Export Tools
+[%collapsible]
+=====
+. Quick Export
+. Quick Import
+. Coordinates/HSON code
+. Path HSON code
+. Terrain FBX model
+. .pcmodel/.pccol template
+=====
+.Frontiers Other Tools
+[%collapsible]
+=====
+.Heightmapper
+[%collapsible]
+======
+. Heightmapper
+. Splatmap
+. Advanced
+======
+. Place objects along curve
+. Frontiers Density Panel
+. Connect Camera to Camera
+=====
+.Legacy Features
+[%collapsible]
+=====
+. Frontiers GEDIT/HSON Importer
+=====
 ====
