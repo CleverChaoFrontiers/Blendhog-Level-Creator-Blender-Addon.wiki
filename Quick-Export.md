@@ -12,10 +12,13 @@ Any sub-collections within the Terrain collection are exported as seperate terra
 Adding the suffixes "_NoVis" or "_NoCol" onto the start of the name of a sub-collection ignores visual terrain or collision respectively for that collection. These suffixes are removed from the exported terrain-model and btmesh names.\
 ![](https://raw.githubusercontent.com/wiki/CleverChaoFrontiers/Frontiers-Level-Creator-Blender-Addon/Images/wiki-docs/quick-export/terrain-collection-1.png)
 ### Model instances
-Adding the prefix "\_INST\_" onto the start of an object name ignores its geometry and collision when exporting, but instead creates an instance (copy) of the collection with the same name at its location. For example, any object named "\_INST\_Building" will create a copy of the collection "Building" at its location.\
+Instances for models can be made, which is useful for many reasons such as performance and storage usage, it creates a copy of an existing mesh and places it in another location.\
+To do this, create any type of object (regular mesh object is the best option), and name it with the following format:\
+INST("name-of-mesh", < Optional: visual/collision >)\
+The first argument is the name of the collection you want to duplicate. The second argument is optional, and lets you choose whether to copy only the visual terrain or only the collision of the terrain. E.g. INST("BackgroundTree", visual)
+Adding "InstOnly_" to the start of a collection name to make in instance-only - so the mesh won't appear at its original position but it will appear at the locations where it's instanced.\
 ![](https://raw.githubusercontent.com/wiki/CleverChaoFrontiers/Frontiers-Level-Creator-Blender-Addon/Images/wiki-docs/quick-export/terrain-collection-2.png)
 
-**[ ! NOTE : UPDATE FOR NEW INSTANCING SYSTEM BEFORE RELEASE ! ]**
 ## Objects
 This exports all the Frontiers Objects in the selected Objects collection. The object exported is based on the name of the object, so renaming an object may cause it to not be recognised. Paths, PointLights and SpotLights are also exported regardless of name.
 The Blender project must be saved first, and the Object collection selected.\
