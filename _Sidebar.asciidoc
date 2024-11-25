@@ -17,8 +17,8 @@
 .Frontiers Export Tools
 [%collapsible]
 =====
-. link:./Quick Export[Quick Export]
-. link:./Quick Import[Quick Import]
+. link:./Quick-Export[Quick Export]
+. link:./Quick-Import[Quick Import]
 . Coordinates/HSON code
 . Path HSON code
 . Terrain FBX model
