@@ -15,7 +15,7 @@ Your object has been placed!
 
 ## Editing objects
 
-![image](https://github.com/user-attachments/assets/3cc6b862-ce65-429f-a53b-13a9a31221f6)
+![image](https://github.com/user-attachments/assets/514dad2b-9622-4080-a045-176804e79017)
 
 Objects can be edited in this menu in the Object Properties tab. Check the checkmark to see the options.
 
@@ -75,7 +75,19 @@ In Blender 4.1 it has its own curve edit mode overlay menu.
 
 The arrows indicates the rotation and direction of the rail and can be tilted by selecting a node and pressing CTRL + T
 
+## Rails in Blender 4.1+
+If you are using Blender 4.1 or higher, you can get more accurate rails.
+Press this button in the tools panel in the blendhog side tab.
 
+![image](https://github.com/user-attachments/assets/a5af1717-b0ee-45b8-af83-8ce16d7ee9ed)
+
+The rail will now be accurate to ingame rails. 
+
+![image](https://github.com/user-attachments/assets/f00f46f4-3642-4800-8c78-ee7d341e7c4b)
+
+In the rail's modifier tab you can change its type and see more settings (if you are using quick export, be aware that the type set by the name will have priority over this modifer)
+
+![image](https://github.com/user-attachments/assets/73746fba-3b28-4901-b3c1-fbeee3832fa1)
 
 
 _Written by CleverChao_
