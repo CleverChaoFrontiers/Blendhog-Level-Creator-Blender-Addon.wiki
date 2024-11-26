@@ -2,6 +2,7 @@
 [%collapsible]
 ====
 . link:./Installation-Guide[Installation Guide]
+. link:./Mod-Set-Up[Mod Set Up]
 . link:./Placing-Objects-and-Rails[Placing Objects and Rails]
 ====
 .Tutorials
