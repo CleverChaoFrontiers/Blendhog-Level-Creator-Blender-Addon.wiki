@@ -1,7 +1,7 @@
 # Requires:
 [HedgeModManager](https://gamebanana.com/tools/6311). 
 
-#Setting up a new mod
+# Setting up a new mod
 In HedgeModManager (HMM from now on), press the Add Mod button:
 
 ![image](https://github.com/user-attachments/assets/9c4bdd74-f601-45a6-828d-5c7f22592f61)
