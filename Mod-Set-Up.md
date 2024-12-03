@@ -14,4 +14,5 @@ Select any name for the mod. I will leave it as is for this tutorial. Then selec
 
 ![image](https://github.com/user-attachments/assets/76cb3792-a458-4645-b209-9f40620fc2ea)
 
-(This tutorial is a work in progress. See [https://www.youtube.com/watch?v=5LVaQwz9-7k](https://www.youtube.com/watch?v=5LVaQwz9-7k) for a continuation for now)
+(This tutorial is a work in progress. See the video [https://www.youtube.com/watch?v=ZQq9hYJGCfM](How to make a Shadow Gens/Sonic Frontiers Level! [Blendhog Level Creator Tutorial]
+) for a continuation for now)
