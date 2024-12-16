@@ -10,6 +10,7 @@
 ====
 . link:./Parenting[Parenting]
 . link:./Using-Switches-(general-guide)[Using Switches]
+. link:./Using-Cameras[Using Cameras]
 ====
 .Documentation
 [%collapsible]
