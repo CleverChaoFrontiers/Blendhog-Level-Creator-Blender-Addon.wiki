@@ -18,7 +18,7 @@ Open the parameter menu and you will see a bunch of settings. Here's a breakdown
 | InterpolateTypeEnter/Leave| Type of interpolation movement for the two enter parameters above |
 | state | Sets if the camera volume is on or off by default. If off, it needs a switch to activate (See [Using Switches](https://github.com/CleverChaoFrontiers/Blendhog-Level-Creator-Blender-Addon/wiki/Using-Switches-(general-guide)))|
 | action | Sets if the camera volume activates once or every time you enter the volume |
-| disableFreeMode| Sets if freecam can be used (openzone only) |
+| disableFreeMode| Sets if freecam can be used (in frontiers: openzone only) |
 | Volume/Shapetype| Type of shape of the volume |
 | Volume/basePoint| Sets where the basepoint of the volume should be (IN BLENDHOG THIS IS SET TO BASE CENTER IN THE ASSET. CHANGING IT WILL GIVE STRANGE EFFECTS) |
 | Volume/CollisionFilter| Sets what type of collision activates the camera volume |
