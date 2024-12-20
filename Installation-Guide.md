@@ -14,6 +14,7 @@ for the add-on is.\
 ![Add-ons > Install from disk](https://raw.githubusercontent.com/wiki/CleverChaoFrontiers/Frontiers-Level-Creator-Blender-Addon/Images/wiki-installation_guide/install-img-10.png)
 * Select the .zip file, then click Install Add-on.
 * Go down to Preferences > Tool Filepaths and open all of the required tools' exe files in each field. If one of the tools is not downloaded, press the download button next to it (HedgeSet is provided with Frontiers Level Creator).\
+* KnuxTools requires .net 6. If this does not work for you, try .net 8, and if it still doesn't work you may need to build KnuxTools yourself.
 ![Preferences > Tool Filepaths](https://raw.githubusercontent.com/wiki/CleverChaoFrontiers/Frontiers-Level-Creator-Blender-Addon/Images/wiki-installation_guide/install-img-2.png)
 * To open the Level Creator panel, go to the workspace and press N.
 * Go to the Frontiers Level Creator tab down the side.\
